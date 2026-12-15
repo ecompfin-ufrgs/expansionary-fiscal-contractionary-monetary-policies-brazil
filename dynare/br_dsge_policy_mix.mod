@@ -98,8 +98,3 @@ rho_g     = 0.9;
 
 /
 end;
-
-estimation(datafile='../data/processed/br_dsge_observables.mat',
-           mode_compute=4, mh_replic=20000, mh_nblocks=2, mh_jscale=0.3,
-           nograph) y infl r debt_y;
-@#endif
