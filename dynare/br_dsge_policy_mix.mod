@@ -232,30 +232,7 @@ resid;
 steady(tolf=1e-10);
 check;
 
-@#if ESTIMATION == 1
-// -----------------------------------------------------------------------------
-// Bayesian estimation: Kalman filter likelihood (FR-06) + RWMH (FR-07)
-// -----------------------------------------------------------------------------
-set_dynare_seed(20080101);
-varobs dy_obs pi_obs i_obs nfsp_obs;
 
-estimated_params;
-    theta,   beta_pdf,   0.75, 0.10;
-    iota,    beta_pdf,   0.50, 0.15;
-    omega,   beta_pdf,   0.40, 0.10;
-    rho_r,   beta_pdf,   0.75, 0.10;
-    phi_pi,  normal_pdf, 1.50, 0.25;
-    phi_dy,  normal_pdf, 0.25, 0.10;
-    rho_s,   beta_pdf,   0.70, 0.10;
-    gamma_b, gamma_pdf,  0.30, 0.10;
-    rho_a,   beta_pdf,   0.50, 0.20;
-    rho_z,   beta_pdf,   0.50, 0.20;
-    rho_g,   beta_pdf,   0.50, 0.20;
-    stderr eps_a,  inv_gamma_pdf, 0.01,   2;
-    stderr eps_z,  inv_gamma_pdf, 0.01,   2;
-    stderr eps_nu, inv_gamma_pdf, 0.0025, 2;
-    stderr eps_g,  inv_gamma_pdf, 0.01,   2;
-    stderr eps_s,  inv_gamma_pdf, 0.005,  2;
 end;
 
 estimation(datafile='../data/processed/br_dsge_observables.mat',
