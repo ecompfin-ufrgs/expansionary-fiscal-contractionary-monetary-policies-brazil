@@ -3,20 +3,6 @@
  *  BR-DSGE-Mix -- Core DSGE model (SDD item 2.1.1.2, "DSGE Core Engine")
  * =============================================================================
  *
- *  New Keynesian model of the Brazilian fiscal-monetary policy mix:
- *    - Households:  CRRA utility, preference shock, money demand, bonds
- *    - Firms:       Calvo (1983) staggered prices, decreasing returns to labor;
- *                   non-reoptimizing firms index prices to a geometric average of
- *                   past inflation and the inflation target (inflation inertia)
- *    - Central bank: Taylor rule with interest-rate smoothing (Selic)
- *    - Government:  spending, lump-sum taxes, one-period nominal debt,
- *                   fiscal rule (taxes respond to the debt level)
- *
- *  Baseline: Gali (2015), "Monetary Policy, Inflation, and the Business Cycle",
- *  2nd ed., Chapter 3, following the non-linear Dynare implementation by
- *  Johannes Pfeifer (github.com/JohannesPfeifer/DSGE_mod, Gali_2015).
- *  Extension: government sector and measurement equations for Brazilian data.
- *
  *  The equations are written in NON-LINEAR form. Dynare computes the first-order
  *  (log-)linear approximation, applies the generalized Schur (QZ) decomposition
  *  and checks the Blanchard-Kahn conditions (SRS FR-04, FR-05).
@@ -33,8 +19,6 @@
  *  shrinks the determinacy region (Ascari and Ropele, 2009) and the baseline
  *  Taylor rule fails Blanchard-Kahn. Indexation to the target removes the
  *  trend-inflation distortion: in steady state Pi_star = 1 and S = 1.
- *
- *  Requires Dynare >= 5.0 (tested with Dynare 6.0 under GNU Octave 8.4).
  *
  *  NOTE: the calibration below is a PLACEHOLDER for testing. Final values must
  *  come from DOMAIN.md / the estimation step (SDD item 2.1.1.3).
