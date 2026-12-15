@@ -7,10 +7,6 @@
  * Calibration values are provisional; final values come from the estimation.
  */
 
-@#ifndef ESTIMATION
-  @#define ESTIMATION = 0   // 1 = Bayesian estimation (needs ../data/processed/br_dsge_observables.mat)
-@#endif
-
 // -----------------------------------------------------------------------------
 // Variables
 // -----------------------------------------------------------------------------
