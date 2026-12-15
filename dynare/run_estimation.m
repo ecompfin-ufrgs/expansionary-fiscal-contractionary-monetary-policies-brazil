@@ -62,7 +62,7 @@ cleanup = onCleanup(@() cd(old_dir));
 
 data_file = fullfile('..', 'data', 'processed', 'br_dsge_observables.mat');
 out_file  = fullfile('output', 'br_dsge_results.mat');
-obs_names = {'dy_obs'; 'pi_obs'; 'i_obs'; 'nfsp_obs'; 'dm_obs'};
+obs_names = {'dy_obs'; 'pi_obs'; 'i_obs'; 'nfsp_obs'};
 
 results = struct();
 results.mode = mode;
@@ -74,7 +74,7 @@ if strcmp(mode, 'estimate')
     if ~exist(data_file, 'file')
         error('run_estimation:noData', 'Data file not found: %s', data_file);
     end
-    dynare br_dsge_policy_mix noclearall nolog nograph -DRUN_IRFS=0 -DESTIMATION=1
+    dynare br_dsge_policy_mix noclearall nolog nograph -DESTIMATION=1
 
     % posterior draws (all chains, after burn-in)
     files = dir(fullfile(M_.dname, 'metropolis', [M_.fname '_mh*_blck*.mat']));
@@ -111,7 +111,7 @@ if strcmp(mode, 'estimate')
         M_.Sigma_e(j, j) = pm.shocks_std.(snames{k})^2;
     end
 else
-    dynare br_dsge_policy_mix noclearall nolog nograph -DRUN_IRFS=0
+    dynare br_dsge_policy_mix noclearall nolog nograph
 end
 
 % parameter overrides (e.g. sliders of the citizen mode)
