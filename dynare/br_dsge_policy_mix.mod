@@ -1,10 +1,6 @@
 /*
  * BR-DSGE-Mix: DSGE core engine (SDD 2.1.1.2)
  *
- *
- * Endogenous variables in lower case are LOGS (written with exp()), so the
- * first-order solution computed by Dynare is a log-linearization.
- * Calibration values are provisional; final values come from the estimation.
  */
 
 // -----------------------------------------------------------------------------
