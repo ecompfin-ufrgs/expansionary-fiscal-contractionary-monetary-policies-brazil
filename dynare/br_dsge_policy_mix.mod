@@ -147,7 +147,7 @@ estimation(
     mh_init_scale = 2,             // dispersao dos pontos iniciais no RWMH
     brooks_gelman_plotrows = 3,    // linhas de parametros por figura no Brooks-Gelman-Rubin
     smoother                       // filtro de Kalman
-) dy_obs pi_obs i_obs debt_y;          // inclui nas saidas do Dynare o crescimento do PIB, o IPCA e a relacao divida-PIB
+) dy_obs pi_obs i_obs debt_y;          // inclui nas saidas do Dynare o crescimento do PIB, o IPCA, a taxa de juros nominal e a relacao divida-PIB
 
 
 // -----------------------------------------------------------------------------
