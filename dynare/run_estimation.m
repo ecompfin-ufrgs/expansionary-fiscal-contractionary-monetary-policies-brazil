@@ -22,7 +22,7 @@ set(0, 'defaultfigurevisible', 'off');
 
 % Execucao do Dynare
 try
-    dynare br_dsge_policy_mix noclearall nograph;
+    dynare br_dsge_policy_mix noclearall nodisplay;
 
     % Salvamento em .mat
     results_file = fullfile(output_dir, 'br_dsge_results.mat');
